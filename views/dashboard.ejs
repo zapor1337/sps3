@@ -1,0 +1,7 @@
+<h1><%= title %></h1>
+<p>Добро пожаловать, <%= user.fio %>!</p>
+<ul>
+  <% requests.forEach(r => { %>
+    <li><%= r.room_name %> — <%= r.status %></li>
+  <% }) %>
+</ul>
